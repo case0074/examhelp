@@ -1,0 +1,10 @@
+# Dependencies
+exam-app/node_modules/
+
+# Build output (remove this line if you want `dist/` on GitHub for static hosting without CI)
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
